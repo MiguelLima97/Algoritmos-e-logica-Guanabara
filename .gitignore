@@ -1,0 +1,17 @@
+# Executaveis gerados ao compilar C
+*.exe
+*.out
+a.out
+programa
+
+# Python
+__pycache__/
+*.pyc
+
+# Arquivos de entrada temporarios
+entrada*.txt
+
+# Editor / SO
+.vscode/
+Thumbs.db
+.DS_Store
