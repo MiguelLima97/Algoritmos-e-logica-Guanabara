@@ -15,16 +15,25 @@ Repositório pessoal para acompanhar o curso de **Algoritmos e Lógica de Progra
 
 ## Linguagens
 
-A maioria das soluções é escrita em **C** ou **Python**. Se outra linguagem passar a ser usada, ela será adicionada aqui.
+A ideia é resolver cada exercício em três versões:
+
+| Linguagem | Extensão | Ferramenta |
+|-----------|----------|------------|
+| Portugol  | `.alg`   | [VisuAlg](https://visualg3.com.br/) |
+| C         | `.c`     | `gcc` |
+| Python    | `.py`    | Python 3 |
+
+As três versões de um exercício ficam na mesma pasta e com o mesmo nome, mudando só a extensão. Se outra linguagem passar a ser usada, ela será adicionada aqui.
 
 ## Estrutura
 
 ```
 exercicios/
-├── aula-01/                  # beecrowd, uma pasta por aula
+├── aula-02/                  # beecrowd, uma pasta por aula
+│   ├── 1000-hello-world.alg
 │   ├── 1000-hello-world.c
-│   └── 1001-extremamente-basico.py
-├── aula-02/
+│   └── 1000-hello-world.py
+├── aula-03/
 │   └── ...
 └── selecao/                  # lista selecionada do Guanabara
     ├── 01-ano-bissexto.py
@@ -35,7 +44,8 @@ listas/
 ```
 
 - **beecrowd:** uma pasta por aula, `aula-XX` (dois dígitos). Um arquivo por exercício, `<id-beecrowd>-<nome-curto>.<ext>`.
-  - Ex.: `exercicios/aula-01/1001-extremamente-basico.c`
+  - Ex.: `exercicios/aula-02/1000-hello-world.c`
+  - Aulas sem exercícios não têm pasta.
 - **Seleção do Guanabara:** todos em `exercicios/selecao/`. Um arquivo por exercício, `<nº-na-seleção>-<nome-curto>.<ext>`, com o número em dois dígitos (01 a 21).
   - Ex.: `exercicios/selecao/11-ordenacao.c`
 - Nomes de arquivo sempre em minúsculas, sem acento e com hífens.
@@ -44,9 +54,10 @@ listas/
 
 > A lista abaixo é atualizada conforme o curso avança.
 
-| Aula | Tema | Exercícios (beecrowd) |
-|------|------|-----------------------|
-| —    | —    | —                     |
+| Aula | Exercícios (beecrowd)        | Feito |
+|------|------------------------------|-------|
+| 01   | Sem exercícios               | —     |
+| 02   | 1000 - Hello World!          | [x]   |
 
 ## Lista selecionada do Guanabara
 
@@ -66,12 +77,18 @@ Alguns exercícios usam números aleatórios ou pedem várias entradas interativ
 
 Os exercícios do beecrowd leem da entrada padrão (`stdin`) e escrevem na saída padrão (`stdout`). Dá para digitar a entrada no terminal ou redirecionar de um arquivo.
 
+### Portugol (VisuAlg)
+
+Abra o arquivo `.alg` no VisuAlg e execute com **F9**. A entrada é digitada na janela de execução.
+
+> Os arquivos `.alg` são salvos pelo VisuAlg em ANSI (Latin-1). Por isso os acentos podem aparecer trocados no GitHub, mas abrem certo no VisuAlg.
+
 ### C
 
 Requer o `gcc` (no Windows, via [MSYS2/MinGW](https://www.msys2.org/) ou WSL).
 
 ```bash
-gcc exercicios/aula-01/1001-extremamente-basico.c -o programa -lm
+gcc exercicios/aula-02/1000-hello-world.c -o programa -lm
 ./programa
 ```
 
@@ -88,8 +105,8 @@ Com a entrada em um arquivo:
 Requer Python 3.
 
 ```bash
-python exercicios/aula-01/1001-extremamente-basico.py
-python exercicios/aula-01/1001-extremamente-basico.py < entrada.txt
+python exercicios/aula-02/1000-hello-world.py
+python exercicios/aula-02/1000-hello-world.py < entrada.txt
 ```
 
 > No PowerShell, o redirecionamento `<` não funciona. Use: `Get-Content entrada.txt | python arquivo.py`
@@ -107,7 +124,7 @@ Regras:
    - `test/`: arquivos de entrada/saída de teste
    - `chore/`: tarefas de manutenção (estrutura, `.gitignore`, configs)
 3. As mensagens de commit também seguem Conventional Commits: `<tipo>: <descrição>` (ex.: `feat: adiciona 1001 extremamente basico em C`).
-4. Ao terminar, faça o merge da branch na `main` localmente e apague a branch.
+4. Ao terminar, faça o merge da branch na `main` localmente e apague a branch. A exceção é a `docs/atualizar-readme`, que é permanente e usada para todas as atualizações do README.
 5. Antes de começar algo novo, sempre atualize sua `main` local com `git pull`.
 
 Exemplos de mensagens:
