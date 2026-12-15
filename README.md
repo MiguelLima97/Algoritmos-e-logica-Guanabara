@@ -1,10 +1,14 @@
 # Algoritmos e Lógica - Curso em Vídeo (Guanabara)
 
-Repositório pessoal para acompanhar o curso de **Algoritmos e Lógica de Programação** do Gustavo Guanabara (Curso em Vídeo), com as soluções dos exercícios do [beecrowd](https://judge.beecrowd.com/) feitos ao longo das aulas.
+Repositório pessoal para acompanhar o curso de **Algoritmos e Lógica de Programação** do Gustavo Guanabara (Curso em Vídeo), com as soluções dos exercícios feitos ao longo das aulas:
+
+- **79 problemas do [beecrowd](https://judge.beecrowd.com/)**, divididos por aula.
+- **21 exercícios selecionados da lista do Guanabara** ([listas/selecao.md](listas/selecao.md)), que cobrem o que o beecrowd não treina: números aleatórios, laços controlados pelo usuário, ordenação, vetores paralelos, procedimentos e funções.
 
 ## Objetivos
 
 - Praticar lógica de programação resolvendo os exercícios propostos em cada aula.
+- Complementar o beecrowd com a lista de exercícios selecionados do Guanabara.
 - Guardar o histórico de evolução com commits pequenos e descritivos.
 - Manter os exercícios organizados por aula, para servir de consulta no futuro.
 - Exercitar o fluxo básico de Git (branches, commits, merge) mesmo em um projeto individual.
@@ -17,17 +21,24 @@ A maioria das soluções é escrita em **C** ou **Python**. Se outra linguagem p
 
 ```
 exercicios/
-├── aula-01/
+├── aula-01/                  # beecrowd, uma pasta por aula
 │   ├── 1000-hello-world.c
 │   └── 1001-extremamente-basico.py
 ├── aula-02/
 │   └── ...
-└── ...
+└── selecao/                  # lista selecionada do Guanabara
+    ├── 01-ano-bissexto.py
+    └── ...
+listas/
+├── selecao.md                # enunciados e checklist da seleção
+└── exercicios-algoritmos-selecao.pdf
 ```
 
-- Uma pasta por aula: `aula-XX` (dois dígitos).
-- Um arquivo por exercício: `<id-beecrowd>-<nome-curto>.<ext>`, tudo em minúsculas e com hífens.
-  - Ex.: `1001-extremamente-basico.c`
+- **beecrowd:** uma pasta por aula, `aula-XX` (dois dígitos). Um arquivo por exercício, `<id-beecrowd>-<nome-curto>.<ext>`.
+  - Ex.: `exercicios/aula-01/1001-extremamente-basico.c`
+- **Seleção do Guanabara:** todos em `exercicios/selecao/`. Um arquivo por exercício, `<nº-na-seleção>-<nome-curto>.<ext>`, com o número em dois dígitos (01 a 21).
+  - Ex.: `exercicios/selecao/11-ordenacao.c`
+- Nomes de arquivo sempre em minúsculas, sem acento e com hífens.
 
 ## Exercícios por aula
 
@@ -36,6 +47,20 @@ exercicios/
 | Aula | Tema | Exercícios (beecrowd) |
 |------|------|-----------------------|
 | —    | —    | —                     |
+
+## Lista selecionada do Guanabara
+
+São 21 exercícios em 5 blocos. Os enunciados completos e o checklist de progresso estão em [listas/selecao.md](listas/selecao.md).
+
+| Bloco                          | Exercícios |
+|--------------------------------|------------|
+| Condições e números aleatórios | 1 a 3      |
+| Laços com controle             | 4 a 7      |
+| Vetores                        | 8 a 12     |
+| Procedimentos                  | 13 a 18    |
+| Funções com retorno            | 19 a 21    |
+
+Alguns exercícios usam números aleatórios ou pedem várias entradas interativas. Por isso, é melhor rodar no terminal digitando a entrada do que redirecionar de um arquivo.
 
 ## Como rodar
 
