@@ -1,0 +1,4 @@
+# Arquivos binarios: o Git nao deve converter finais de linha
+*.pdf binary
+*.png binary
+*.jpg binary
