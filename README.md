@@ -15,7 +15,7 @@ Repositório pessoal para acompanhar o curso de **Algoritmos e Lógica de Progra
 
 ## Linguagens
 
-A ideia é resolver cada exercício em três versões:
+A ideia é resolver cada exercício em até três versões:
 
 | Linguagem | Extensão | Ferramenta |
 |-----------|----------|------------|
@@ -52,12 +52,21 @@ listas/
 
 ## Exercícios por aula
 
-> A lista abaixo é atualizada conforme o curso avança.
+> A lista abaixo é atualizada conforme o curso avança. O beecrowd não aceita Portugol, então a versão enviada ao juiz é sempre a de C ou Python.
 
-| Aula | Exercícios (beecrowd)        | Feito |
-|------|------------------------------|-------|
-| 01   | Sem exercícios               | —     |
-| 02   | 1000 - Hello World!          | [x]   |
+| Aula | Tema                          | ID   | Problema                                                              | Soluções            |
+|------|-------------------------------|------|-----------------------------------------------------------------------|---------------------|
+| 01   | Sem exercícios                | —    | —                                                                     | —                   |
+| 02   | Primeiro algoritmo (escreva)  | 1000 | [Hello World!](https://judge.beecrowd.com/pt/problems/view/1000)      | Portugol, C, Python |
+| 03   | Entrada e operadores          | 1001 | [Extremamente Básico](https://judge.beecrowd.com/pt/problems/view/1001) | Portugol, C       |
+| 03   | Entrada e operadores          | 1003 | [Soma Simples](https://judge.beecrowd.com/pt/problems/view/1003)      | C                   |
+| 03   | Entrada e operadores          | 1004 | [Produto Simples](https://judge.beecrowd.com/pt/problems/view/1004)   | C                   |
+| 03   | Entrada e operadores          | 1007 | [Diferença](https://judge.beecrowd.com/pt/problems/view/1007)         | C                   |
+| 03   | Entrada e operadores          | 1005 | [Média 1](https://judge.beecrowd.com/pt/problems/view/1005)           | C                   |
+| 03   | Entrada e operadores          | 1006 | [Média 2](https://judge.beecrowd.com/pt/problems/view/1006)           | C                   |
+| 03   | Entrada e operadores          | 1008 | [Salário](https://judge.beecrowd.com/pt/problems/view/1008)           | C                   |
+| 03   | Entrada e operadores          | 1010 | [Cálculo Simples](https://judge.beecrowd.com/pt/problems/view/1010)   | C                   |
+| 03   | Entrada e operadores          | 1009 | [Salário com Bônus](https://judge.beecrowd.com/pt/problems/view/1009) | C                   |
 
 ## Lista selecionada do Guanabara
 
