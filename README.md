@@ -67,6 +67,13 @@ listas/
 | 03   | Entrada e operadores          | 1008 | [Salário](https://judge.beecrowd.com/pt/problems/view/1008)           | C                   |
 | 03   | Entrada e operadores          | 1010 | [Cálculo Simples](https://judge.beecrowd.com/pt/problems/view/1010)   | C                   |
 | 03   | Entrada e operadores          | 1009 | [Salário com Bônus](https://judge.beecrowd.com/pt/problems/view/1009) | C                   |
+| 03   | Entrada e operadores          | 1002 | [Área do Círculo](https://judge.beecrowd.com/pt/problems/view/1002) | C                   |
+| 03   | Entrada e operadores          | 1011 | [Esfera](https://judge.beecrowd.com/pt/problems/view/1011) | C                   |
+| 03   | Entrada e operadores          | 1012 | [Área](https://judge.beecrowd.com/pt/problems/view/1012) | C                   |
+| 03   | Entrada e operadores          | 1016 | [Distância](https://judge.beecrowd.com/pt/problems/view/1016) | C                   |
+| 03   | Entrada e operadores          | 1017 | [Gasto de Combustível](https://judge.beecrowd.com/pt/problems/view/1017) | C                   |
+| 03   | Entrada e operadores          | 1019 | [Conversão de Tempo](https://judge.beecrowd.com/pt/problems/view/1019) | C                   |
+| 03   | Entrada e operadores          | 1020 | [Idade em Dias](https://judge.beecrowd.com/pt/problems/view/1020) | C                   |
 
 ## Lista selecionada do Guanabara
 
