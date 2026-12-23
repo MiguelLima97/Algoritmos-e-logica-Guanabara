@@ -73,6 +73,7 @@ listas/
 | 03   | Entrada e operadores          | 1015 | [Distância Entre Dois Pontos](https://judge.beecrowd.com/pt/problems/view/1015) | C                   |
 | 03   | Entrada e operadores          | 1016 | [Distância](https://judge.beecrowd.com/pt/problems/view/1016) | C                   |
 | 03   | Entrada e operadores          | 1017 | [Gasto de Combustível](https://judge.beecrowd.com/pt/problems/view/1017) | C                   |
+| 03   | Entrada e operadores          | 1018 | [Cédulas](https://judge.beecrowd.com/pt/problems/view/1018) | C                   |
 | 03   | Entrada e operadores          | 1019 | [Conversão de Tempo](https://judge.beecrowd.com/pt/problems/view/1019) | C                   |
 | 03   | Entrada e operadores          | 1020 | [Idade em Dias](https://judge.beecrowd.com/pt/problems/view/1020) | C                   |
 
