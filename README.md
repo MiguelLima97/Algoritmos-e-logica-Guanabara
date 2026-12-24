@@ -70,7 +70,7 @@ listas/
 | 03   | Entrada e operadores          | 1002 | [Área do Círculo](https://judge.beecrowd.com/pt/problems/view/1002) | C                   |
 | 03   | Entrada e operadores          | 1011 | [Esfera](https://judge.beecrowd.com/pt/problems/view/1011) | C                   |
 | 03   | Entrada e operadores          | 1012 | [Área](https://judge.beecrowd.com/pt/problems/view/1012) | C                   |
-| 03   | Entrada e operadores          | 1013 | [O Maior](https://judge.beecrowd.com/pt/problems/view/1013) | Pendente            |
+| 03   | Entrada e operadores          | 1013 | [O Maior](https://judge.beecrowd.com/pt/problems/view/1013) | C                   |
 | 03   | Entrada e operadores          | 1015 | [Distância Entre Dois Pontos](https://judge.beecrowd.com/pt/problems/view/1015) | C                   |
 | 03   | Entrada e operadores          | 1016 | [Distância](https://judge.beecrowd.com/pt/problems/view/1016) | C                   |
 | 03   | Entrada e operadores          | 1017 | [Gasto de Combustível](https://judge.beecrowd.com/pt/problems/view/1017) | C                   |
