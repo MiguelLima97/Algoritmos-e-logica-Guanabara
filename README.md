@@ -54,6 +54,14 @@ listas/
 
 > A lista abaixo é atualizada conforme o curso avança. Ela é ordenada pelo número da aula e, dentro de cada aula, pelo ID do beecrowd. O beecrowd não aceita Portugol, então a versão enviada ao juiz é sempre a de C ou Python.
 
+| Bloco                                    | Exercícios                       |
+|------------------------------------------|----------------------------------|
+| Aula 02: Primeiro algoritmo (escreva)    | 1000                             |
+| Aula 03: Entrada e operadores            | 1001 a 1013 e 1015 a 1020        |
+| Aula 07: Condicionais 1 (se/senão)       | 1035, 1036, 1043, 1044 e 1046    |
+
+A lista completa, com o link de cada problema e as linguagens usadas:
+
 | Aula | Tema                          | ID   | Problema                                                              | Soluções            |
 |------|-------------------------------|------|-----------------------------------------------------------------------|---------------------|
 | 01   | Sem exercícios                | —    | —                                                                     | —                   |
