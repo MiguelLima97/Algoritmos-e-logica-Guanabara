@@ -77,11 +77,11 @@ listas/
 | 03   | Entrada e operadores          | 1018 | [Cédulas](https://judge.beecrowd.com/pt/problems/view/1018) | C                   |
 | 03   | Entrada e operadores          | 1019 | [Conversão de Tempo](https://judge.beecrowd.com/pt/problems/view/1019) | C                   |
 | 03   | Entrada e operadores          | 1020 | [Idade em Dias](https://judge.beecrowd.com/pt/problems/view/1020) | C                   |
-| 07   | Condicionais 1 (se/senão)     | 1035 | [Teste de Seleção 1](https://judge.beecrowd.com/pt/problems/view/1035) | Pendente            |
-| 07   | Condicionais 1 (se/senão)     | 1044 | [Múltiplos](https://judge.beecrowd.com/pt/problems/view/1044) | Pendente            |
-| 07   | Condicionais 1 (se/senão)     | 1046 | [Tempo de Jogo](https://judge.beecrowd.com/pt/problems/view/1046) | Pendente            |
-| 07   | Condicionais 1 (se/senão)     | 1043 | [Triângulo](https://judge.beecrowd.com/pt/problems/view/1043) | Pendente            |
-| 07   | Condicionais 1 (se/senão)     | 1036 | [Fórmula de Bhaskara](https://judge.beecrowd.com/pt/problems/view/1036) | Pendente            |
+| 07   | Condicionais 1 (se/senão)     | 1035 | [Teste de Seleção 1](https://judge.beecrowd.com/pt/problems/view/1035) | C                   |
+| 07   | Condicionais 1 (se/senão)     | 1044 | [Múltiplos](https://judge.beecrowd.com/pt/problems/view/1044) | C                   |
+| 07   | Condicionais 1 (se/senão)     | 1046 | [Tempo de Jogo](https://judge.beecrowd.com/pt/problems/view/1046) | C                   |
+| 07   | Condicionais 1 (se/senão)     | 1043 | [Triângulo](https://judge.beecrowd.com/pt/problems/view/1043) | C                   |
+| 07   | Condicionais 1 (se/senão)     | 1036 | [Fórmula de Bhaskara](https://judge.beecrowd.com/pt/problems/view/1036) | C                   |
 
 ## Lista selecionada do Guanabara
 
