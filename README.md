@@ -70,6 +70,7 @@ listas/
 | 03   | Entrada e operadores          | 1002 | [Área do Círculo](https://judge.beecrowd.com/pt/problems/view/1002) | C                   |
 | 03   | Entrada e operadores          | 1011 | [Esfera](https://judge.beecrowd.com/pt/problems/view/1011) | C                   |
 | 03   | Entrada e operadores          | 1012 | [Área](https://judge.beecrowd.com/pt/problems/view/1012) | C                   |
+| 03   | Entrada e operadores          | 1013 | [O Maior](https://judge.beecrowd.com/pt/problems/view/1013) | Pendente            |
 | 03   | Entrada e operadores          | 1015 | [Distância Entre Dois Pontos](https://judge.beecrowd.com/pt/problems/view/1015) | C                   |
 | 03   | Entrada e operadores          | 1016 | [Distância](https://judge.beecrowd.com/pt/problems/view/1016) | C                   |
 | 03   | Entrada e operadores          | 1017 | [Gasto de Combustível](https://judge.beecrowd.com/pt/problems/view/1017) | C                   |
@@ -77,7 +78,6 @@ listas/
 | 03   | Entrada e operadores          | 1019 | [Conversão de Tempo](https://judge.beecrowd.com/pt/problems/view/1019) | C                   |
 | 03   | Entrada e operadores          | 1020 | [Idade em Dias](https://judge.beecrowd.com/pt/problems/view/1020) | C                   |
 | 07   | Condicionais 1 (se/senão)     | 1035 | [Teste de Seleção 1](https://judge.beecrowd.com/pt/problems/view/1035) | Pendente            |
-| 07   | Condicionais 1 (se/senão)     | 1013 | [O Maior](https://judge.beecrowd.com/pt/problems/view/1013) | Pendente            |
 | 07   | Condicionais 1 (se/senão)     | 1044 | [Múltiplos](https://judge.beecrowd.com/pt/problems/view/1044) | Pendente            |
 | 07   | Condicionais 1 (se/senão)     | 1046 | [Tempo de Jogo](https://judge.beecrowd.com/pt/problems/view/1046) | Pendente            |
 | 07   | Condicionais 1 (se/senão)     | 1043 | [Triângulo](https://judge.beecrowd.com/pt/problems/view/1043) | Pendente            |
