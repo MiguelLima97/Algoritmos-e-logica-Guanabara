@@ -52,22 +52,22 @@ listas/
 
 ## Exercícios por aula
 
-> A lista abaixo é atualizada conforme o curso avança. O beecrowd não aceita Portugol, então a versão enviada ao juiz é sempre a de C ou Python.
+> A lista abaixo é atualizada conforme o curso avança. Ela é ordenada pelo número da aula e, dentro de cada aula, pelo ID do beecrowd. O beecrowd não aceita Portugol, então a versão enviada ao juiz é sempre a de C ou Python.
 
 | Aula | Tema                          | ID   | Problema                                                              | Soluções            |
 |------|-------------------------------|------|-----------------------------------------------------------------------|---------------------|
 | 01   | Sem exercícios                | —    | —                                                                     | —                   |
 | 02   | Primeiro algoritmo (escreva)  | 1000 | [Hello World!](https://judge.beecrowd.com/pt/problems/view/1000)      | Portugol, C, Python |
 | 03   | Entrada e operadores          | 1001 | [Extremamente Básico](https://judge.beecrowd.com/pt/problems/view/1001) | Portugol, C       |
+| 03   | Entrada e operadores          | 1002 | [Área do Círculo](https://judge.beecrowd.com/pt/problems/view/1002) | C                   |
 | 03   | Entrada e operadores          | 1003 | [Soma Simples](https://judge.beecrowd.com/pt/problems/view/1003)      | C                   |
 | 03   | Entrada e operadores          | 1004 | [Produto Simples](https://judge.beecrowd.com/pt/problems/view/1004)   | C                   |
-| 03   | Entrada e operadores          | 1007 | [Diferença](https://judge.beecrowd.com/pt/problems/view/1007)         | C                   |
 | 03   | Entrada e operadores          | 1005 | [Média 1](https://judge.beecrowd.com/pt/problems/view/1005)           | C                   |
 | 03   | Entrada e operadores          | 1006 | [Média 2](https://judge.beecrowd.com/pt/problems/view/1006)           | C                   |
+| 03   | Entrada e operadores          | 1007 | [Diferença](https://judge.beecrowd.com/pt/problems/view/1007)         | C                   |
 | 03   | Entrada e operadores          | 1008 | [Salário](https://judge.beecrowd.com/pt/problems/view/1008)           | C                   |
-| 03   | Entrada e operadores          | 1010 | [Cálculo Simples](https://judge.beecrowd.com/pt/problems/view/1010)   | C                   |
 | 03   | Entrada e operadores          | 1009 | [Salário com Bônus](https://judge.beecrowd.com/pt/problems/view/1009) | C                   |
-| 03   | Entrada e operadores          | 1002 | [Área do Círculo](https://judge.beecrowd.com/pt/problems/view/1002) | C                   |
+| 03   | Entrada e operadores          | 1010 | [Cálculo Simples](https://judge.beecrowd.com/pt/problems/view/1010)   | C                   |
 | 03   | Entrada e operadores          | 1011 | [Esfera](https://judge.beecrowd.com/pt/problems/view/1011) | C                   |
 | 03   | Entrada e operadores          | 1012 | [Área](https://judge.beecrowd.com/pt/problems/view/1012) | C                   |
 | 03   | Entrada e operadores          | 1013 | [O Maior](https://judge.beecrowd.com/pt/problems/view/1013) | C                   |
@@ -78,10 +78,10 @@ listas/
 | 03   | Entrada e operadores          | 1019 | [Conversão de Tempo](https://judge.beecrowd.com/pt/problems/view/1019) | C                   |
 | 03   | Entrada e operadores          | 1020 | [Idade em Dias](https://judge.beecrowd.com/pt/problems/view/1020) | C                   |
 | 07   | Condicionais 1 (se/senão)     | 1035 | [Teste de Seleção 1](https://judge.beecrowd.com/pt/problems/view/1035) | C                   |
+| 07   | Condicionais 1 (se/senão)     | 1036 | [Fórmula de Bhaskara](https://judge.beecrowd.com/pt/problems/view/1036) | C                   |
+| 07   | Condicionais 1 (se/senão)     | 1043 | [Triângulo](https://judge.beecrowd.com/pt/problems/view/1043) | C                   |
 | 07   | Condicionais 1 (se/senão)     | 1044 | [Múltiplos](https://judge.beecrowd.com/pt/problems/view/1044) | C                   |
 | 07   | Condicionais 1 (se/senão)     | 1046 | [Tempo de Jogo](https://judge.beecrowd.com/pt/problems/view/1046) | C                   |
-| 07   | Condicionais 1 (se/senão)     | 1043 | [Triângulo](https://judge.beecrowd.com/pt/problems/view/1043) | C                   |
-| 07   | Condicionais 1 (se/senão)     | 1036 | [Fórmula de Bhaskara](https://judge.beecrowd.com/pt/problems/view/1036) | C                   |
 
 ## Lista selecionada do Guanabara
 
