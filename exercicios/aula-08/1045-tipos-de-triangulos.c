@@ -53,7 +53,9 @@ int main()
             printf("TRIANGULO EQUILATERO\n");
         }
         else if (A == B || B == C || A == C)
+        {
             printf("TRIANGULO ISOSCELES\n");
+        }
     }
     return 0;
 }
