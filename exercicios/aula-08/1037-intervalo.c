@@ -8,7 +8,6 @@ int main()
 
     if (value >= 0 && value <= 25)
     {
-
         printf("Intervalo [0,25]\n");
     }
     else if (value > 25 && value <= 50)
