@@ -59,7 +59,7 @@ listas/
 | Aula 02: Primeiro algoritmo (escreva)    | 1000                             |
 | Aula 03: Entrada e operadores            | 1001 a 1013 e 1015 a 1020        |
 | Aula 07: Condicionais 1 (se/senão)       | 1035, 1036, 1043, 1044 e 1046    |
-| Aula 08: Condicionais 2 (aninhadas e escolha) | 1037, 1038, 1041, 1045, 1048 e 1049 |
+| Aula 08: Condicionais 2 (aninhadas e escolha) | 1037, 1038, 1041, 1045, 1048, 1049, 1050 e 1051 |
 
 A lista completa, com o link de cada problema e as linguagens usadas:
 
@@ -99,8 +99,8 @@ A lista completa, com o link de cada problema e as linguagens usadas:
 | 08   | Condicionais 2 (aninhadas e escolha) | 1047 | [Tempo de Jogo com Minutos](https://judge.beecrowd.com/pt/problems/view/1047) | Pendente            |
 | 08   | Condicionais 2 (aninhadas e escolha) | 1048 | [Aumento de Salário](https://judge.beecrowd.com/pt/problems/view/1048) | C                   |
 | 08   | Condicionais 2 (aninhadas e escolha) | 1049 | [Animal](https://judge.beecrowd.com/pt/problems/view/1049) | C                   |
-| 08   | Condicionais 2 (aninhadas e escolha) | 1050 | [DDD](https://judge.beecrowd.com/pt/problems/view/1050) | Pendente            |
-| 08   | Condicionais 2 (aninhadas e escolha) | 1051 | [Imposto de Renda](https://judge.beecrowd.com/pt/problems/view/1051) | Pendente            |
+| 08   | Condicionais 2 (aninhadas e escolha) | 1050 | [DDD](https://judge.beecrowd.com/pt/problems/view/1050) | C                   |
+| 08   | Condicionais 2 (aninhadas e escolha) | 1051 | [Imposto de Renda](https://judge.beecrowd.com/pt/problems/view/1051) | C                   |
 | 08   | Condicionais 2 (aninhadas e escolha) | 1052 | [Mês](https://judge.beecrowd.com/pt/problems/view/1052) | Pendente            |
 
 ## Lista selecionada do Guanabara
