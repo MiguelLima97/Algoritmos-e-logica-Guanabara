@@ -59,7 +59,7 @@ listas/
 | Aula 02: Primeiro algoritmo (escreva)    | 1000                             |
 | Aula 03: Entrada e operadores            | 1001 a 1013 e 1015 a 1020        |
 | Aula 07: Condicionais 1 (se/senão)       | 1035, 1036, 1043, 1044 e 1046    |
-| Aula 08: Condicionais 2 (aninhadas e escolha) | 1037, 1038, 1041, 1045, 1048, 1049, 1050, 1051 e 1052 |
+| Aula 08: Condicionais 2 (aninhadas e escolha) | 1037, 1038, 1040, 1041, 1045, 1048, 1049, 1050, 1051 e 1052 |
 
 A lista completa, com o link de cada problema e as linguagens usadas:
 
@@ -93,7 +93,7 @@ A lista completa, com o link de cada problema e as linguagens usadas:
 | 07   | Condicionais 1 (se/senão)     | 1046 | [Tempo de Jogo](https://judge.beecrowd.com/pt/problems/view/1046) | C                   |
 | 08   | Condicionais 2 (aninhadas e escolha) | 1037 | [Intervalo](https://judge.beecrowd.com/pt/problems/view/1037) | C                   |
 | 08   | Condicionais 2 (aninhadas e escolha) | 1038 | [Lanche](https://judge.beecrowd.com/pt/problems/view/1038) | C                   |
-| 08   | Condicionais 2 (aninhadas e escolha) | 1040 | [Média 3](https://judge.beecrowd.com/pt/problems/view/1040) | Pendente            |
+| 08   | Condicionais 2 (aninhadas e escolha) | 1040 | [Média 3](https://judge.beecrowd.com/pt/problems/view/1040) | C                   |
 | 08   | Condicionais 2 (aninhadas e escolha) | 1041 | [Coordenadas de um Ponto](https://judge.beecrowd.com/pt/problems/view/1041) | C                   |
 | 08   | Condicionais 2 (aninhadas e escolha) | 1045 | [Tipos de Triângulos](https://judge.beecrowd.com/pt/problems/view/1045) | C                   |
 | 08   | Condicionais 2 (aninhadas e escolha) | 1047 | [Tempo de Jogo com Minutos](https://judge.beecrowd.com/pt/problems/view/1047) | Pendente            |
