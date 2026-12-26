@@ -102,6 +102,13 @@ A lista completa, com o link de cada problema e as linguagens usadas:
 | 08   | Condicionais 2 (aninhadas e escolha) | 1050 | [DDD](https://judge.beecrowd.com/pt/problems/view/1050) | C                   |
 | 08   | Condicionais 2 (aninhadas e escolha) | 1051 | [Imposto de Renda](https://judge.beecrowd.com/pt/problems/view/1051) | C                   |
 | 08   | Condicionais 2 (aninhadas e escolha) | 1052 | [Mês](https://judge.beecrowd.com/pt/problems/view/1052) | C                   |
+| 09   | Repetição 1 (enquanto) | 1113 | [Crescente e Decrescente](https://judge.beecrowd.com/pt/problems/view/1113) | Pendente            |
+| 09   | Repetição 1 (enquanto) | 1114 | [Senha Fixa](https://judge.beecrowd.com/pt/problems/view/1114) | Pendente            |
+| 09   | Repetição 1 (enquanto) | 1115 | [Quadrante](https://judge.beecrowd.com/pt/problems/view/1115) | Pendente            |
+| 09   | Repetição 1 (enquanto) | 1117 | [Validação de Nota](https://judge.beecrowd.com/pt/problems/view/1117) | Pendente            |
+| 09   | Repetição 1 (enquanto) | 1150 | [Ultrapassando Z](https://judge.beecrowd.com/pt/problems/view/1150) | Pendente            |
+| 09   | Repetição 1 (enquanto) | 1154 | [Idades](https://judge.beecrowd.com/pt/problems/view/1154) | Pendente            |
+| 09   | Repetição 1 (enquanto) | 1160 | [Crescimento Populacional](https://judge.beecrowd.com/pt/problems/view/1160) | Pendente            |
 
 ## Lista selecionada do Guanabara
 
