@@ -14,7 +14,7 @@ int main()
         {
             printf("Decrescente\n");
         }
-    scanf("%d %d", &x, &y);
+        scanf("%d %d", &x, &y);
     }
 
     return 0;
