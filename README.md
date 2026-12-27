@@ -110,6 +110,9 @@ A lista completa, com o link de cada problema e as linguagens usadas:
 | 09   | Repetição 1 (enquanto) | 1150 | [Ultrapassando Z](https://judge.beecrowd.com/pt/problems/view/1150) | C                   |
 | 09   | Repetição 1 (enquanto) | 1154 | [Idades](https://judge.beecrowd.com/pt/problems/view/1154) | C                   |
 | 09   | Repetição 1 (enquanto) | 1160 | [Crescimento Populacional](https://judge.beecrowd.com/pt/problems/view/1160) | C                   |
+| 10   | Repetição 2 (repita) | 1118 | [Várias Notas com Validação](https://judge.beecrowd.com/pt/problems/view/1118) | Pendente            |
+| 10   | Repetição 2 (repita) | 1131 | [Grenais](https://judge.beecrowd.com/pt/problems/view/1131) | Pendente            |
+| 10   | Repetição 2 (repita) | 1134 | [Tipo de Combustível](https://judge.beecrowd.com/pt/problems/view/1134) | Pendente            |
 
 ## Lista selecionada do Guanabara
 
