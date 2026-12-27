@@ -60,6 +60,7 @@ listas/
 | Aula 03: Entrada e operadores            | 1001 a 1013 e 1015 a 1020        |
 | Aula 07: Condicionais 1 (se/senão)       | 1035, 1036, 1043, 1044 e 1046    |
 | Aula 08: Condicionais 2 (aninhadas e escolha) | 1037, 1038, 1040, 1041, 1045, 1047, 1048, 1049, 1050, 1051 e 1052 |
+| Aula 09: Repetição 1 (enquanto)          | 1113, 1114, 1115, 1117, 1150, 1154 e 1160 |
 
 A lista completa, com o link de cada problema e as linguagens usadas:
 
@@ -102,13 +103,13 @@ A lista completa, com o link de cada problema e as linguagens usadas:
 | 08   | Condicionais 2 (aninhadas e escolha) | 1050 | [DDD](https://judge.beecrowd.com/pt/problems/view/1050) | C                   |
 | 08   | Condicionais 2 (aninhadas e escolha) | 1051 | [Imposto de Renda](https://judge.beecrowd.com/pt/problems/view/1051) | C                   |
 | 08   | Condicionais 2 (aninhadas e escolha) | 1052 | [Mês](https://judge.beecrowd.com/pt/problems/view/1052) | C                   |
-| 09   | Repetição 1 (enquanto) | 1113 | [Crescente e Decrescente](https://judge.beecrowd.com/pt/problems/view/1113) | Pendente            |
-| 09   | Repetição 1 (enquanto) | 1114 | [Senha Fixa](https://judge.beecrowd.com/pt/problems/view/1114) | Pendente            |
-| 09   | Repetição 1 (enquanto) | 1115 | [Quadrante](https://judge.beecrowd.com/pt/problems/view/1115) | Pendente            |
-| 09   | Repetição 1 (enquanto) | 1117 | [Validação de Nota](https://judge.beecrowd.com/pt/problems/view/1117) | Pendente            |
-| 09   | Repetição 1 (enquanto) | 1150 | [Ultrapassando Z](https://judge.beecrowd.com/pt/problems/view/1150) | Pendente            |
-| 09   | Repetição 1 (enquanto) | 1154 | [Idades](https://judge.beecrowd.com/pt/problems/view/1154) | Pendente            |
-| 09   | Repetição 1 (enquanto) | 1160 | [Crescimento Populacional](https://judge.beecrowd.com/pt/problems/view/1160) | Pendente            |
+| 09   | Repetição 1 (enquanto) | 1113 | [Crescente e Decrescente](https://judge.beecrowd.com/pt/problems/view/1113) | C                   |
+| 09   | Repetição 1 (enquanto) | 1114 | [Senha Fixa](https://judge.beecrowd.com/pt/problems/view/1114) | C                   |
+| 09   | Repetição 1 (enquanto) | 1115 | [Quadrante](https://judge.beecrowd.com/pt/problems/view/1115) | C                   |
+| 09   | Repetição 1 (enquanto) | 1117 | [Validação de Nota](https://judge.beecrowd.com/pt/problems/view/1117) | C                   |
+| 09   | Repetição 1 (enquanto) | 1150 | [Ultrapassando Z](https://judge.beecrowd.com/pt/problems/view/1150) | C                   |
+| 09   | Repetição 1 (enquanto) | 1154 | [Idades](https://judge.beecrowd.com/pt/problems/view/1154) | C                   |
+| 09   | Repetição 1 (enquanto) | 1160 | [Crescimento Populacional](https://judge.beecrowd.com/pt/problems/view/1160) | C                   |
 
 ## Lista selecionada do Guanabara
 
